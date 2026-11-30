@@ -14,7 +14,6 @@ export function HomePage({ token, onNavigate }: { token: string; onNavigate: (pa
       <p>Monitorea la operación diaria, controla la flota y evalúa la huella de carbono estimada.</p>
       <div className="hero-decoration" aria-hidden="true"><span>EL</span><i /><i /><i /></div>
     </div>
-    <DashboardPanel token={token} onNavigate={onNavigate} />
     <div className="module-section-heading"><div><p className="panel-label">ESPACIO DE TRABAJO</p><h2>Módulos operativos</h2></div><span className="edition-tag">04 MÓDULOS DISPONIBLES</span></div>
     <div className="module-grid">{modules.map(module =>
       <article className="module-card" key={module.number}>
@@ -23,5 +22,6 @@ export function HomePage({ token, onNavigate }: { token: string; onNavigate: (pa
         <button type="button" className="module-link" onClick={() => onNavigate(module.title)}>Abrir {module.title.toLowerCase()} <span aria-hidden="true">→</span></button>
       </article>
     )}</div>
+    <DashboardPanel token={token} onNavigate={onNavigate} />
   </section>
 }

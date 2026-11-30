@@ -65,10 +65,9 @@ export function DashboardPanel({ token, onNavigate }: { token: string; onNavigat
         <div className="dashboard-header">
           <div>
             <h2>Resumen operativo y sostenibilidad</h2>
-            <p className="dashboard-subtitle">Indicadores en vivo de flota, entregas y estimación de emisiones CO₂.</p>
+            <p className="dashboard-subtitle dashboard-loading" role="status">Cargando indicadores operativos…</p>
           </div>
         </div>
-        <p className="dashboard-loading" role="status">Cargando indicadores operativos…</p>
         <div className="kpi-grid" aria-hidden="true">
           {[0, 1, 2, 3].map(item => <div key={item} className="kpi-card kpi-skeleton" />)}
         </div>
