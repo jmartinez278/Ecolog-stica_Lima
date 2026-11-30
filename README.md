@@ -1,6 +1,6 @@
 # EcoLogística Lima
 
-**Versión del proyecto:** 1.5.0 · **Revisión del README:** 1.5.0 · **Actualizado:** 17/11/2026
+**Versión del proyecto:** 1.5.0 · **Revisión del README:** 1.5.1 · **Actualizado:** 29/11/2026
 
 [![ECO - CI](https://github.com/jmartinez278/Ecolog-stica_Lima/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/jmartinez278/Ecolog-stica_Lima/actions/workflows/ci.yml)
 [![ECO - Tests](https://github.com/jmartinez278/Ecolog-stica_Lima/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/jmartinez278/Ecolog-stica_Lima/actions/workflows/tests.yml)
@@ -159,7 +159,8 @@ Ecolog-stica_Lima/
 │   ├── 01 Inicio/
 │   ├── 02 Planificación/
 │   ├── 03 Implementación/    Sprints 1–3 e Inspección 04 (Green IT)
-│   └── 03 Inplementación/    Sprint 4 (ruta exacta exigida por la consigna)
+│   ├── 03 Inplementación/    Sprint 4 (ruta exacta exigida por la consigna)
+│   └── 04 Cierre/            Informes y evidencias de cierre
 ├── .gitignore
 └── README.md
 ```
@@ -369,6 +370,20 @@ Los cuatro entregables están en [`docs/03 Inplementación/Sprint 4/`](<docs/03 
 
 Ejecutar la suite E2E localmente (desde `src/frontend`): `npx playwright install` y `npm run e2e`; contra producción, solo pruebas de lectura: `E2E_BASE_URL=https://ecologistica-lima.vercel.app npm run e2e:prod`. Detalles en el [README del frontend](src/frontend/README.md).
 
+## Cierre del proyecto
+
+Los siete entregables se encuentran en `docs/04 Cierre/`. Cada informe incluye un enlace de retorno a este README.
+
+| Entregable | Documento |
+|---|---|
+| Reporte de Estado | [01 Reporte de Estado V_1_0_0](<docs/04 Cierre/01 Reporte de Estado V_1_0_0.md>) |
+| Reporte de Variación | [02 Reporte de Variación V_1_0_0](<docs/04 Cierre/02 Reporte de Variación V_1_0_0.md>) |
+| Reporte de Análisis de Valor Ganado - EVM | [03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0](<docs/04 Cierre/03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0.md>) |
+| Tableros de Control - Híbridos | [04 Tableros de Control - Híbridos V_1_0_0](<docs/04 Cierre/04 Tableros de Control - Híbridos V_1_0_0.md>) |
+| Radiadores de Información | [05 Radiadores de Información V_1_0_0](<docs/04 Cierre/05 Radiadores de Información V_1_0_0.md>) |
+| Reporte Final del Proyecto | [06 Reporte Final del Proyecto V_1_0_0](<docs/04 Cierre/06 Reporte Final del Proyecto V_1_0_0.md>) |
+| Reporte Final de Lecciones Aprendidas | [07 Reporte Final de Lecciones Aprendidas V_1_0_0](<docs/04 Cierre/07 Reporte Final de Lecciones Aprendidas V_1_0_0.md>) |
+
 ## Despliegue y CI/CD
 
 La distribución acordada es **frontend en Vercel, backend FastAPI y PostgreSQL en Render**.
@@ -403,6 +418,7 @@ publicación automática debe verificarse en [GitHub Actions](https://github.com
 | 1.4.2 | 10/11/2026 | Estado remoto de Sprint 4 actualizado; CD GitHub Actions preparado para Vercel/Render, guía de activación y artefacto frontend del mismo CI. |
 | 1.4.3 | 10/11/2026 | Enlaces públicos de aplicación y API; infraestructura Vercel/Render configurada, verificación de acceso y promoción por API con equipo/proyecto explícitos. |
 | 1.5.0 | 17/11/2026 | Sprint 4: badges de workflows, índice de los cuatro entregables, suite Playwright, workflows `ci.yml`/`tests.yml`/`deploy-production.yml` (reemplazan `cd.yml` y `dependency-audit.yml`), stack V_1_1_0 y estructura actualizada. |
+| 1.5.1 | 29/11/2026 | Índice de los siete informes de cierre y navegación de ida y vuelta. |
 
 ---
 
