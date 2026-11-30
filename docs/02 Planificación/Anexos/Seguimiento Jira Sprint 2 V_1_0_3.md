@@ -10,7 +10,7 @@
 |---:|---:|---:|---:|
 | **5** | **0** | **5 en revisión** | **5** |
 
-**Alcance del corte:** Jira devuelve el Sprint 2 en estado `future`, aunque su intervalo configurado ya había comenzado. El objetivo se registró a las 17:10 del 06/10/2026. Tras las pruebas locales, ECO-17 a ECO-21 pasaron de `To Do` a `In Review / QA`; siguen con prioridad `Highest` y sin responsable. El código de US-011 a US-015 ya fue integrado; una historia se declara `Done` únicamente cuando cumple todos los puntos aplicables del [Definition of Done](<../01 Transformando a ágil V_1_0_1.md>). `Requieren atención` cuenta las cinco tarjetas por prioridad alta, falta de asignación y DoD abierto; no indica un bloqueo técnico confirmado.
+**Alcance del corte:** Jira devuelve el Sprint 2 en estado `future`, aunque su intervalo configurado ya había comenzado. El objetivo se registró a las 17:10 del 06/10/2026. Tras las pruebas locales, ECO-17 a ECO-21 pasaron de `To Do` a `In Review / QA`; siguen con prioridad `Highest` y sin responsable. El código de US-011 a US-015 ya fue integrado; una historia se declara `Done` únicamente cuando cumple todos los puntos aplicables del [Definition of Done](<../01 Transformando a ágil V_1_1_0.md>). `Requieren atención` cuenta las cinco tarjetas por prioridad alta, falta de asignación y DoD abierto; no indica un bloqueo técnico confirmado.
 
 ## Fechas planificadas en Jira y hechos comprobados
 
@@ -41,7 +41,7 @@ Se reutiliza el mismo proyecto `ECO`, la épica [EP-01 / ECO-1](https://jhonpait
 | US-015 Actualizar condiciones de entrega del cliente | [ECO-21](https://jhonpaitanrcm.atlassian.net/browse/ECO-21) | ECO-1 | 3 | In Review / QA | Sin asignar |
 | **Total** | **5 historias** |  | **15** | **0 Done** | **5 sin asignar** |
 
-Los criterios BDD están en [Transformando a ágil](<../01 Transformando a ágil V_1_0_1.md>). La integración técnica se describe en el [informe de estado del Sprint 2](<../../03 Implementación/Sprint 2/01 Informe de estado del proyecto V_1_0_0.md>).
+Los criterios BDD están en [Transformando a ágil](<../01 Transformando a ágil V_1_1_0.md>). La integración técnica se describe en el [informe de estado del Sprint 2](<../../03 Implementación/Sprint 2/01 Informe de estado del proyecto V_1_0_0.md>).
 
 ## 3. Sprint Planning y Sprint Goal
 

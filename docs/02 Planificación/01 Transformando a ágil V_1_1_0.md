@@ -5,10 +5,10 @@
 | Campo | Detalle |
 |---|---|
 | **Proyecto** | EcoLogística Lima – Optimizador de Rutas Sostenibles para DistriRápido S.A.C. |
-| **Integrantes** | Luis Antony Gonzalo Guerrero, Jhon Robert Paitan Montes, Marco Jhair Martinez Llanos, Rodrigo Vladimir Arce Curi |
+| **Integrantes** | Luis Antony Gonzalo Guerrero, Jhon Robert Paitan Montes, Marco Jhair Martinez Llanos, Rodrigo Vladimir Arce Curi, Piero Pool Chaupis Leguía |
 | **Fecha** | 08/09/2026 |
-| **Última revisión** | 29/09/2026 |
-| **Versión** | 1.0.1 |
+| **Última revisión** | 30/11/2026 |
+| **Versión** | 1.1.0 |
 | **Fase** | 02 – Planificación del Proyecto |
 
 ---
@@ -1424,6 +1424,7 @@ Esta matriz verifica que el **artefacto de planificación define** los elementos
 |---|---|---|---|
 | **1.0.0** | 08/09/2026 | Creación inicial del artefacto de transformación ágil a partir de la línea base RF/RNF. | Equipo EcoLogística Lima |
 | **1.0.1** | 29/09/2026 | Aclaración de que la matriz valida el diseño del DoD y no su ejecución durante el Sprint 1. | Revisión técnica del repositorio |
+| **1.1.0** | 30/11/2026 | Re-baselining de cierre: US-001 a US-015 confirmadas, desplegadas y aceptadas (v1.5.0); US-016 a US-023 diferidas al backlog de Fase 2 (optimización VRPTW, mapas y re-optimización) para proteger estabilidad, calidad y plazos académicos; incorporación del 5.º integrante. | Equipo EcoLogística Lima |
 
 ---
 

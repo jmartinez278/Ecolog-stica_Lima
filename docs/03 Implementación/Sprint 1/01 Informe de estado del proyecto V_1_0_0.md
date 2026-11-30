@@ -16,7 +16,7 @@
 
 El [Sprint Goal](../../02%20Planificación/02%20Artefactos%20Jira%20V_1_0_2.md) busca establecer la base operativa para registrar y consultar vehículos, pedidos y conductores. Hay código y pruebas automatizadas para US-001 a US-010 en `src/backend/` y `src/frontend/`. La API incluye autenticación, roles, auditoría y contratos OpenAPI; la interfaz permite los flujos solicitados. La generación de rutas y los módulos posteriores no forman parte de este incremento.
 
-**Estado de aceptación:** ninguna historia se declara formalmente `Done` en este informe. La [definición global de terminado](../../02%20Planificación/01%20Transformando%20a%20ágil%20V_1_0_1.md) requiere, entre otros, revisión por pares, análisis de seguridad, staging, compatibilidad y aprobación de escenarios BDD. No constan esas evidencias completas ni una demostración ante interesados. Esta distinción evita convertir la existencia de código en una aprobación del sprint.
+**Estado de aceptación:** ninguna historia se declara formalmente `Done` en este informe. La [definición global de terminado](../../02%20Planificación/01%20Transformando%20a%20ágil%20V_1_1_0.md) requiere, entre otros, revisión por pares, análisis de seguridad, staging, compatibilidad y aprobación de escenarios BDD. No constan esas evidencias completas ni una demostración ante interesados. Esta distinción evita convertir la existencia de código en una aprobación del sprint.
 
 ## Historias de Usuario completadas en este Sprint
 

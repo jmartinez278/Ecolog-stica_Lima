@@ -3,7 +3,7 @@
 # Adenda de planificación — Sprint 3
 
 **Versión documental:** V_1_0_6 · **Versión del proyecto:** 1.3.0 · **Actualizado:** 25/10/2026 (Lima).<br>
-**Base:** [Transformando a ágil V_1_0_1](<../01 Transformando a ágil V_1_0_1.md>) y [seguimiento de Sprint 2](<Seguimiento Jira Sprint 2 V_1_0_3.md>).<br>
+**Base:** [Transformando a ágil V_1_0_1](<../01 Transformando a ágil V_1_1_0.md>) y [seguimiento de Sprint 2](<Seguimiento Jira Sprint 2 V_1_0_3.md>).<br>
 **Rama de entrega:** `Sprint-3` del fork `RodrigoAC12/Ecolog-stica_Lima`.
 
 ## Alcance y trazabilidad

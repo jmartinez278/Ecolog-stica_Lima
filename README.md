@@ -1,6 +1,6 @@
 # EcoLogística Lima
 
-**Versión del proyecto:** 1.5.0 · **Revisión del README:** 1.5.1 · **Actualizado:** 29/11/2026
+**Versión del proyecto:** 1.5.0 · **Revisión del README:** 1.5.2 · **Actualizado:** 30/11/2026
 
 [![ECO - CI](https://github.com/jmartinez278/Ecolog-stica_Lima/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/jmartinez278/Ecolog-stica_Lima/actions/workflows/ci.yml)
 [![ECO - Tests](https://github.com/jmartinez278/Ecolog-stica_Lima/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/jmartinez278/Ecolog-stica_Lima/actions/workflows/tests.yml)
@@ -9,6 +9,13 @@
 [![Green IT](https://github.com/jmartinez278/Ecolog-stica_Lima/actions/workflows/green-audit.yml/badge.svg?branch=main)](https://github.com/jmartinez278/Ecolog-stica_Lima/actions/workflows/green-audit.yml)
 
 **Aplicación:** [Abrir EcoLogística Lima](https://ecologistica-lima.vercel.app) · **API:** [Swagger](https://ecologistica-lima-api-ktea.onrender.com/docs)
+
+### Índice navegable
+
+- [Alcance del MVP (Entregado vs. Backlog)](#alcance-del-mvp) · [Stack Tecnológico](#stack-tecnológico) · [Arquitectura General](#arquitectura-general)
+- [Fase 01: Inicio y Documentación](#documentación-del-proyecto) · [Fase 02: Planificación](#fase-02-planificación-del-proyecto)
+- [Fase 03: Implementación (Sprints 1–4 y Green IT)](#entregables-del-sprint-1) · [Fase 04: Cierre del proyecto](#cierre-del-proyecto)
+- [Fase 05: Video y Guiones de Sustentación](#evidencia-audiovisual-y-sustentación) · [Despliegue y CI/CD](#despliegue-y-cicd) · [Equipo](#equipo)
 
 **EcoLogística Lima** es un proyecto de software orientado a la optimización sostenible de rutas de distribución de última milla para el escenario empresarial de **DistriRápido S.A.C.**
 
@@ -35,18 +42,24 @@ Diseñar y desarrollar un MVP capaz de optimizar rutas de distribución consider
 
 ## Alcance del MVP
 
-El sistema contempla los siguientes módulos:
+El alcance se re-alineó formalmente en el cierre (`V_1_1_0`) distinguiendo los módulos **entregados y verificados en producción** de las capacidades evolutivas diferidas al backlog de Fase 2:
 
-1. Gestión de flota.
-2. Gestión de pedidos.
-3. Generación de rutas optimizadas.
-4. Visualización de rutas en mapa.
-5. Dashboard de indicadores.
-6. Reportes de sostenibilidad.
-7. Re-optimización dinámica.
-8. Gestión de conductores.
-9. Gestión de clientes.
-10. Seguimiento de emisiones.
+### Entregado y verificado al cierre (US-001 a US-015 + Panel de Indicadores y Emisiones)
+
+1. **Autenticación y seguridad JWT** (token en memoria, RBAC, protección OWASP Top 10).
+2. **Panel de indicadores operativos y sostenibilidad** (`GET /api/v1/dashboard/summary`): KPIs de pedidos por estado, capacidad de flota, conductores activos, distribución de clientes por distrito y estimación metodológica de emisiones de CO₂e (factores DEFRA/IPCC 2024 y guía MINAM Perú).
+3. **Gestión de flota (vehículos)** con capacidad, estado, filtros y paginación eficiente.
+4. **Gestión de pedidos** con asociación a clientes, estados operativos y paginación.
+5. **Gestión de conductores** (datos, licencia, disponibilidad).
+6. **Gestión de clientes** (dirección, contacto, unicidad de correo electrónico).
+7. **Optimización Green IT y calidad continua** (−91,34 % bytes/sesión, Lighthouse 100, SWDM v4, CI/CD Vercel/Render y E2E en 3 navegadores).
+
+### Backlog evolutivo — Fase 2 (US-016 a US-023, fuera de alcance de cierre)
+
+8. Generación de rutas optimizadas (VRPTW / Green VRP).
+9. Visualización cartográfica de rutas en mapa (Leaflet + OpenStreetMap).
+10. Re-optimización dinámica ante incidencias de tráfico en tiempo real.
+11. Reportes PDF de sostenibilidad y plan de compensación de carbono.
 
 ---
 
@@ -173,19 +186,19 @@ Los cuatro entregables obligatorios de la consigna de planificación se encuentr
 
 | Entregable | Documento |
 |---|---|
-| 1. Transformación ágil, historias, BDD y DoD | [01 Transformando a ágil V_1_0_1](<docs/02 Planificación/01 Transformando a ágil V_1_0_1.md>) |
+| 1. Transformación ágil, historias, BDD y DoD | [01 Transformando a ágil V_1_1_0](<docs/02 Planificación/01 Transformando a ágil V_1_1_0.md>) |
 | 2. Configuración y evidencias de Jira | [02 Artefactos Jira V_1_0_2](<docs/02 Planificación/02 Artefactos Jira V_1_0_2.md>) |
-| 3. Matriz de riesgos y respuestas | [03 Registro de riesgos V_1_0_0](<docs/02 Planificación/03 Registro de riesgos V_1_0_0.md>) |
-| 4. Presupuesto financiero del MVP | [04 Presupuesto del proyecto V_1_0_0](<docs/02 Planificación/04 Presupuesto del proyecto V_1_0_0.md>) |
+| 3. Matriz de riesgos y respuestas | [03 Registro de riesgos V_1_1_0](<docs/02 Planificación/03 Registro de riesgos V_1_1_0.md>) |
+| 4. Presupuesto financiero del MVP | [04 Presupuesto del proyecto V_1_1_0](<docs/02 Planificación/04 Presupuesto del proyecto V_1_1_0.md>) |
 
-**Estado y alcance temporal:** son artefactos documentales de planificación. El presupuesto es una **estimación de planificación** pendiente de validación del equipo, no evidencia de gastos. El documento adicional [Seguimiento Jira Sprint 2](<docs/02 Planificación/Anexos/Seguimiento Jira Sprint 2 V_1_0_3.md>) es un anexo de seguimiento posterior y no sustituye al cuarto entregable obligatorio.
+**Estado y alcance temporal:** actualizados a `V_1_1_0` al cierre (30/11/2026) con el re-baselining de alcance, riesgos de transición y conciliación EVM simulada declarada. El documento adicional [Seguimiento Jira Sprint 2](<docs/02 Planificación/Anexos/Seguimiento Jira Sprint 2 V_1_0_3.md>) es un anexo histórico de seguimiento.
 
 ## Documentación del Proyecto
 
 | Documento | Contenido |
 |---|---|
 | 01 | Selección y justificación del enfoque híbrido |
-| 02 | Acta de constitución |
+| 02 | [Acta de constitución V_1_1_0](<docs/01 Inicio/02. Acta de constitución V_1_1_0.md>) |
 | 03 | Visión del producto |
 | 04 | Supuestos y restricciones |
 | 05 | Registro de interesados |
@@ -193,7 +206,7 @@ Los cuatro entregables obligatorios de la consigna de planificación se encuentr
 | 07 | Requisitos no funcionales |
 | 08 | Usuarios, roles y permisos |
 | 09 | Reglas de negocio y trazabilidad |
-| 10 | Evaluación y selección del stack |
+| 10 | [Evaluación y selección del stack V_1_1_0](<docs/01 Inicio/10. Stack tecnológico V_1_1_0.md>) |
 | 11 | Diseño de base de datos |
 | 12 | Arquitectura C4 |
 | 13 | Análisis multidimensional de restricciones |
@@ -222,7 +235,7 @@ El [seguimiento Jira del Sprint 2](<docs/02 Planificación/Anexos/Seguimiento Ji
 
 Jira programó el Sprint 2 del **22/09/2026 a las 19:59:45** al **06/10/2026 a las 19:59:35**, hora de Lima. Los registros de implementación tienen fecha del 06/10; no se atribuye desarrollo a días anteriores sin evidencia. **Una historia solo se cierra cuando cumple todos los puntos aplicables del Definition of Done**; los escenarios BDD están incluidos en DoD-10. Los pendientes sin fecha propia en Jira requieren replanificación si exceden el fin programado.
 
-Para ejecutar el proyecto, consultar las instrucciones técnicas del [backend](src/backend/README.md) y el [frontend](src/frontend/README.md). Los criterios oficiales de aceptación y el Definition of Done están en [Transformando a ágil](<docs/02 Planificación/01 Transformando a ágil V_1_0_1.md>). Las capturas de planificación, identificadas según su contenido real, están en [Artefactos Jira](<docs/02 Planificación/02 Artefactos Jira V_1_0_2.md>).
+Para ejecutar el proyecto, consultar las instrucciones técnicas del [backend](src/backend/README.md) y el [frontend](src/frontend/README.md). Los criterios oficiales de aceptación y el Definition of Done están en [Transformando a ágil V_1_1_0](<docs/02 Planificación/01 Transformando a ágil V_1_1_0.md>). Las capturas de planificación, identificadas según su contenido real, están en [Artefactos Jira](<docs/02 Planificación/02 Artefactos Jira V_1_0_2.md>).
 
 La verificación técnica del 29/09/2026 pasó con Docker Compose, PostgreSQL aislado, API y frontend: 9 pruebas backend (91,35 % de cobertura), 4 pruebas frontend, build y un recorrido HTTP de US-001 a US-010. La interfaz cargó y navegó sin desbordamiento horizontal a 360 px en el navegador probado. A las 15:04 (hora de Lima) se repitieron el arranque, las pruebas y el build en otro proyecto Compose aislado. La demostración ante interesados y la reunión de retrospectiva del equipo siguen sin evidencia de realización.
 
@@ -276,40 +289,22 @@ FastAPI permitirá generar documentación OpenAPI para facilitar la validación 
 
 ---
 
-## Motor de Optimización
+## Motor de Optimización (Backlog Fase 2 — Diseño Objetivo)
 
-El componente de optimización se mantiene separado de la capa HTTP.
-
-El motor debe considerar variantes de:
-
-- Vehicle Routing Problem.
-- VRPTW.
-- Green VRP.
-- Optimización multiobjetivo.
-
-Los principales criterios de evaluación serán:
-
-- Distancia.
-- Tiempo.
-- Combustible.
-- Emisiones.
-- Penalizaciones.
-- Cumplimiento de ventanas.
-- Capacidad.
-- Seguridad.
+El componente de optimización se diseña desacoplado de la capa HTTP para su implementación en la Fase 2 (US-016 a US-023), sin formar parte del incremento operativo de cierre v1.5.0. Contempla variantes de VRPTW y Green VRP (distancia, tiempo, combustible, emisiones, ventanas de tiempo, capacidad y seguridad).
 
 ---
 
 
 ## Equipo
 
-- Luis Antony Gonzalo Guerrero
-- Jhon Robert Paitan Montes
-- Marco Jhair Martinez Llanos
-- Piero Pool Chauris Leguia
-- Rodrigo Vladimir Arce Curi
+- **Marco Jhair Martinez Llanos** — Director de Proyecto / Product Owner
+- **Jhon Robert Paitan Montes** — Backend / DevOps / CI-CD
+- **Luis Antony Gonzalo Guerrero** — Frontend / UX / Accesibilidad
+- **Rodrigo Vladimir Arce Curi** — QA / E2E Playwright / Seguridad
+- **Piero Pool Chaupis Leguía** — Arquitectura / Datos / Green IT
 
-La lista actual de cinco integrantes fue confirmada por el usuario mediante una imagen el 29/09/2026. Los documentos iniciales enumeran cuatro; falta confirmar desde cuándo participa Piero antes de corregir registros históricos.
+La conformación de los cinco integrantes queda formalizada en el [Acta de Constitución V_1_1_0](<docs/01 Inicio/02. Acta de constitución V_1_1_0.md>).
 
 ---
 
@@ -384,6 +379,16 @@ Los siete entregables se encuentran en `docs/04 Cierre/`. Cada informe incluye u
 | Reporte Final del Proyecto | [06 Reporte Final del Proyecto V_1_0_0](<docs/04 Cierre/06 Reporte Final del Proyecto V_1_0_0.md>) |
 | Reporte Final de Lecciones Aprendidas | [07 Reporte Final de Lecciones Aprendidas V_1_0_0](<docs/04 Cierre/07 Reporte Final de Lecciones Aprendidas V_1_0_0.md>) |
 
+## Evidencia Audiovisual y Sustentación
+
+Los artefactos de soporte audiovisual y exposición final se alojan en `docs/05 Video proyecto/` con enlaces de retorno a este README:
+
+| Artefacto | Documento |
+|---|---|
+| Guion del Video (5 min: Pitch + Demo) | [Guion del video V_1_0_0](<docs/05 Video proyecto/Guion del video V_1_0_0.md>) |
+| Guion de la Sustentación (20 min + Q&A Competencias) | [Guion de la sustentación V_1_0_0](<docs/05 Video proyecto/Guion de la sustentación V_1_0_0.md>) |
+| Video MP4 del proyecto | `docs/05 Video proyecto/EcoLogistica Lima - Pitch y Demo V_1_0_0.mp4` *(en producción tras la revisión final)* |
+
 ## Despliegue y CI/CD
 
 La distribución acordada es **frontend en Vercel, backend FastAPI y PostgreSQL en Render**.
@@ -419,6 +424,7 @@ publicación automática debe verificarse en [GitHub Actions](https://github.com
 | 1.4.3 | 10/11/2026 | Enlaces públicos de aplicación y API; infraestructura Vercel/Render configurada, verificación de acceso y promoción por API con equipo/proyecto explícitos. |
 | 1.5.0 | 17/11/2026 | Sprint 4: badges de workflows, índice de los cuatro entregables, suite Playwright, workflows `ci.yml`/`tests.yml`/`deploy-production.yml` (reemplazan `cd.yml` y `dependency-audit.yml`), stack V_1_1_0 y estructura actualizada. |
 | 1.5.1 | 29/11/2026 | Índice de los siete informes de cierre y navegación de ida y vuelta. |
+| 1.5.2 | 30/11/2026 | Revisión final de cierre: índice navegable, separación explícita de alcance entregado vs. backlog Fase 2, enlaces a documentos reversionados `V_1_1_0`, corrección del apellido Chaupis y sección `docs/05 Video proyecto/`. |
 
 ---
 

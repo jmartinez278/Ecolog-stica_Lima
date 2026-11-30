@@ -6,8 +6,8 @@
 |---|---|
 | **Proyecto** | EcoLogística Lima – Optimizador de Rutas Sostenibles para DistriRápido S.A.C. |
 | **Fase** | 02 – Planificación del Proyecto |
-| **Versión** | 1.0.0 |
-| **Fecha de elaboración** | 23/10/2026 |
+| **Versión** | 1.1.0 |
+| **Fecha de elaboración** | 23/10/2026 (actualizado al cierre el 30/11/2026) |
 | **Moneda principal** | USD (según consigna de planificación) |
 | **Escenario económico** | Proyección referencial académica del costo de desarrollo del MVP; no corresponde a desembolsos reales ni a cotizaciones aceptadas |
 | **Horizonte** | 14 semanas de proyecto; 4 meses equivalentes para aprovisionamiento de servicios |
@@ -18,7 +18,7 @@
 
 El objetivo es estimar de forma desagregada los recursos humanos (CAPEX en la clasificación exigida por la consigna), licencias, infraestructura cloud (OPEX) y contingencia de la plataforma logística. Se contemplan los módulos de gestión de pedidos, vehículos, conductores y clientes, así como los componentes **futuros** previstos: optimización/re-optimización, mapas, indicadores y sostenibilidad. Su inclusión financiera no significa que hayan sido implementados.
 
-La [Acta de Constitución](../01%20Inicio/02.%20Acta%20de%20constituci%C3%B3n%20V_1_0_0.md) fija un **techo máximo de S/ 500,000** para el MVP, **14 semanas** y un escenario separado de **S/ 120,000 anuales** de operación y soporte posterior. El [Registro de Supuestos y Restricciones](../01%20Inicio/04.%20Registro%20de%20supuestos%20y%20restricciones%20V_1_0_0.md) confirma el techo económico; este informe **no lo reemplaza**. Es una estimación de abajo hacia arriba para comparar con ese máximo.
+La [Acta de Constitución](../01%20Inicio/02.%20Acta%20de%20constituci%C3%B3n%20V_1_1_0.md) fija un **techo máximo de S/ 500,000** para el MVP, **14 semanas** y un escenario separado de **S/ 120,000 anuales** de operación y soporte posterior. El [Registro de Supuestos y Restricciones](../01%20Inicio/04.%20Registro%20de%20supuestos%20y%20restricciones%20V_1_0_0.md) confirma el techo económico; este informe **no lo reemplaza**. Es una estimación de abajo hacia arriba para comparar con ese máximo.
 
 **Hipótesis principales:** (a) cinco integrantes pueden asumir varios roles sin equivaler a ocho contrataciones distintas; (b) las horas por rol no representan partes de trabajo ya ejecutados, sino dedicación económica estimada; (c) los servicios se valorizan durante cuatro meses para cubrir las 14 semanas y un margen de configuración; (d) tipo de cambio **hipotético S/ 3.75 por USD**, usado solo para comparar con el techo expresado en soles; (e) las tarifas son costos de oportunidad de trabajo profesional, aunque el desarrollo estudiantil podría no generar pagos salariales.
 
@@ -75,7 +75,7 @@ Se prioriza software de código abierto; se incluyen provisiones para herramient
 
 Se adopta una **reserva del 12% del subtotal**, dentro del 10–15% recomendado por la consigna de planificación, como provisión presupuestaria frente a la matriz de riesgos. `Reserva = 37,840.00 × 12% = 4,540.80 USD`.
 
-La reserva atiende eventualidades sujetas a control de cambios, por ejemplo: **RSK-01/RSK-02** (rendimiento del optimizador), **RSK-03** (servicios de mapas/tráfico), **RSK-07/RSK-08** (vulnerabilidades y permisos), **RSK-10** (estimaciones y calendario), según el [Registro de riesgos](03%20Registro%20de%20riesgos%20V_1_0_0.md). Los riesgos no significan que esos eventos hayan ocurrido.
+La reserva atiende eventualidades sujetas a control de cambios, por ejemplo: **RSK-01/RSK-02** (rendimiento del optimizador), **RSK-03** (servicios de mapas/tráfico), **RSK-07/RSK-08** (vulnerabilidades y permisos), **RSK-10** (estimaciones y calendario), según el [Registro de riesgos](03%20Registro%20de%20riesgos%20V_1_1_0.md). Los riesgos no significan que esos eventos hayan ocurrido.
 
 **Conciliación con el Acta:** el Acta distribuye S/ 25,000 para contingencia (5% de su **techo** de S/ 500,000), mientras este presupuesto utiliza 12% del **subtotal estimado**. La reserva aquí equivale a **S/ 17,028.00**, menor que aquellos S/ 25,000. Las bases de cálculo son distintas y se indican explícitamente; el techo global se conserva. Una futura ampliación que haga rebasar la reserva asignada al techo exigiría aprobación y revisión de la línea base.
 
@@ -112,18 +112,30 @@ El margen no comprometido **no constituye ahorro realizado** y no habilita autom
 5. **Gobierno:** no modificar el techo de S/ 500,000 ni la línea base de 14 semanas sin acuerdo y aprobación documentados; separar los supuestos académicos de acuerdos efectivos de la empresa simulada.
 6. **Cierre financiero:** presentar conciliación con registros de desembolsos únicamente si existen; de lo contrario etiquetar las cifras como *estimadas*.
 
-## 8. Trazabilidad documental
+## 8. Conciliación al Cierre — Escenario Simulado Declarado (30/11/2026)
 
-- [Acta de Constitución — cronograma, techo y contingencia histórica](../01%20Inicio/02.%20Acta%20de%20constituci%C3%B3n%20V_1_0_0.md)
+> **Nota metodológica.** El costo real (AC) y las horas corresponden a un **escenario simulado** construido por el equipo al cierre, coherente con este presupuesto (tasa S/ 3,75/USD; tarifa mixta S/ 97,89/h) y con la evolución observada en Jira y GitHub.
+
+| Concepto | Planificado (BAC / PV) | Ejecutado al 30/11 (AC simulado) | Variación / Proyección |
+|---|---:|---:|---|
+| Línea base de trabajo (PV acum.) | S/ 141 900,00 | S/ 140 100,00 (EV: S/ 127 710,00) | CV = −S/ 12 390,00 · CPI = 0,9116 |
+| Reserva de contingencia | S/ 17 028,00 | Reservada para desviación proyectada | Cubre VAC = −S/ 15 418,67 (saldo S/ 1 609,33) |
+| **Total BAC vs. EAC₁ seleccionado** | **S/ 158 928,00** | **EAC₁ = S/ 174 346,67** | Dentro del techo del Acta (S/ 500 000) |
+
+## 9. Trazabilidad documental
+
+- [Acta de Constitución V_1_1_0 — cronograma, techo y re-baselining](../01%20Inicio/02.%20Acta%20de%20constituci%C3%B3n%20V_1_1_0.md)
 - [Registro de supuestos y restricciones — límite C2](../01%20Inicio/04.%20Registro%20de%20supuestos%20y%20restricciones%20V_1_0_0.md)
-- [Registro de riesgos — matriz de 16 riesgos](03%20Registro%20de%20riesgos%20V_1_0_0.md)
-- [Transformando a ágil — épicas, historias y enablers](01%20Transformando%20a%20%C3%A1gil%20V_1_0_1.md)
+- [Registro de riesgos V_1_1_0 — matriz y cierre](03%20Registro%20de%20riesgos%20V_1_1_0.md)
+- [Transformando a ágil V_1_1_0 — épicas, historias y enablers](01%20Transformando%20a%20%C3%A1gil%20V_1_1_0.md)
 - [Artefactos Jira — backlog, roadmap, Sprint Goal y release](02%20Artefactos%20Jira%20V_1_0_2.md)
+- [Reporte EVM de Cierre](../04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md)
 
-## 9. Historial de control de cambios
+## 10. Historial de control de cambios
 
 | Versión | Fecha | Descripción |
 |---|---|---|
 | **1.0.0** | **23/10/2026** | Primera propuesta de presupuesto académico desagregado en USD, reconciliado con el techo de S/ 500,000 y la referencia anual de soporte del Acta; tarifas y tipo de cambio explícitamente hipotéticos. |
+| **1.1.0** | **30/11/2026** | Incorporación de la conciliación de cierre (AC simulado declarado, EAC₁, VAC y uso proyectado de contingencia) y actualización de enlaces a documentos `V_1_1_0`. |
 
 [← Volver al README Principal](../../README.md)
