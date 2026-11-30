@@ -27,7 +27,7 @@
 | Cronograma EVM acumulado | Predictivo | 🟡 Ámbar | **SPI = 0,9000** (umbral ámbar 0,85–0,94). Brecha localizada únicamente en el paquete de cierre del 30/11. |
 | Costo EVM acumulado (simulado) | Predictivo | 🟡 Ámbar | **CPI = 0,9116** (umbral ámbar 0,85–0,94). EAC₁ = S/ 174 346,67; VAC (−S/ 15 418,67) cubierto por reserva de S/ 17 028. |
 | Índice combinado CSI (SPI × CPI) | Predictivo | 🔴 Rojo* | **CSI = 0,8204** (< 0,85) debido al efecto simultáneo de cierre pendiente (0/100) y CPI típico; vuelve a 0,91 al cerrar paquete. |
-| Documentación y Cierre (docs/04 y 05) | Híbrido | 🟢 Verde | 7 informes actualizados sin marcadores pendientes, documentos base reversionados a `V_1_1_0` y guiones listos para video/sustentación. |
+| Documentación y Cierre (docs/04 y 05) | Híbrido | 🟢 Verde | 7 informes actualizados sin marcadores pendientes, documentos base reversionados a `V_1_1_0` y carpeta `docs/05 Video proyecto/` preparada para el MP4. |
 
 ## 3. Gráficos de Desempeño Predictivo y Ágil
 

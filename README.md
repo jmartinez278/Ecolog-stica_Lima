@@ -15,7 +15,7 @@
 - [Alcance del MVP (Entregado vs. Backlog)](#alcance-del-mvp) · [Stack Tecnológico](#stack-tecnológico) · [Arquitectura General](#arquitectura-general)
 - [Fase 01: Inicio y Documentación](#documentación-del-proyecto) · [Fase 02: Planificación](#fase-02-planificación-del-proyecto)
 - [Fase 03: Implementación (Sprints 1–4 y Green IT)](#entregables-del-sprint-1) · [Fase 04: Cierre del proyecto](#cierre-del-proyecto)
-- [Fase 05: Video y Guiones de Sustentación](#evidencia-audiovisual-y-sustentación) · [Despliegue y CI/CD](#despliegue-y-cicd) · [Equipo](#equipo)
+- [Fase 05: Video del Proyecto](#evidencia-audiovisual) · [Despliegue y CI/CD](#despliegue-y-cicd) · [Equipo](#equipo)
 
 **EcoLogística Lima** es un proyecto de software orientado a la optimización sostenible de rutas de distribución de última milla para el escenario empresarial de **DistriRápido S.A.C.**
 
@@ -379,15 +379,11 @@ Los siete entregables se encuentran en `docs/04 Cierre/`. Cada informe incluye u
 | Reporte Final del Proyecto | [06 Reporte Final del Proyecto V_1_0_0](<docs/04 Cierre/06 Reporte Final del Proyecto V_1_0_0.md>) |
 | Reporte Final de Lecciones Aprendidas | [07 Reporte Final de Lecciones Aprendidas V_1_0_0](<docs/04 Cierre/07 Reporte Final de Lecciones Aprendidas V_1_0_0.md>) |
 
-## Evidencia Audiovisual y Sustentación
+## Evidencia Audiovisual
 
-Los artefactos de soporte audiovisual y exposición final se alojan en `docs/05 Video proyecto/` con enlaces de retorno a este README:
+La evidencia audiovisual del proyecto (Elevator Pitch ~1 min + Demostración Funcional ~4 min, 1080p HD, 4 min 47 s) se aloja en `docs/05 Video proyecto/`:
 
-| Artefacto | Documento |
-|---|---|
-| Guion del Video (5 min: Pitch + Demo) | [Guion del video V_1_0_0](<docs/05 Video proyecto/Guion del video V_1_0_0.md>) |
-| Guion de la Sustentación (20 min + Q&A Competencias) | [Guion de la sustentación V_1_0_0](<docs/05 Video proyecto/Guion de la sustentación V_1_0_0.md>) |
-| Video MP4 del proyecto | `docs/05 Video proyecto/EcoLogistica Lima - Pitch y Demo V_1_0_0.mp4` *(en producción tras la revisión final)* |
+- [EcoLogistica Lima - Pitch y Demo V_1_0_0.mp4](<docs/05 Video proyecto/EcoLogistica Lima - Pitch y Demo V_1_0_0.mp4>)
 
 ## Despliegue y CI/CD
 
