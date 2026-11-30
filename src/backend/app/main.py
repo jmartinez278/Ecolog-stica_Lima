@@ -5,7 +5,7 @@ from fastapi import FastAPI, Request
 from fastapi.middleware.gzip import GZipMiddleware
 from sqlalchemy import text
 
-from app.api import auth, clients, drivers, orders, vehicles
+from app.api import auth, clients, dashboard, drivers, orders, vehicles
 from app.core.http_cache import ETagMiddleware
 from app.core.security import user_from_token
 from app.db.session import SessionLocal
@@ -13,7 +13,7 @@ from app.models import Audit
 
 app = FastAPI(title="EcoLogística Lima", version="1.5.0")
 logger = logging.getLogger(__name__)
-for router in (auth.router, vehicles.router, drivers.router, orders.router, clients.router):
+for router in (auth.router, dashboard.router, vehicles.router, drivers.router, orders.router, clients.router):
     app.include_router(router)
 
 

@@ -12,7 +12,8 @@
 .panel h2, .module-section-heading h2 { font-size: clamp(1.4rem, 2vw, 1.8rem); letter-spacing: -.045em; line-height: 1.15; margin: 0; }
 .panel-description { color: var(--muted); margin: .65rem 0 1.4rem; font-size: .91rem; }
 .panel-heading { display: flex; align-items: center; gap: .7rem; margin-bottom: 1.4rem; }
-.count-pill { background: #263d32; color: #9df8bf; border: 1px solid #417b58; border-radius: 100px; padding: .12rem .55rem; font: 700 .75rem ui-monospace, monospace; }
+.count-pill { background: #263d32; color: #9df8bf; border: 1px solid #417b58; border-radius: 100px; padding: .12rem .55rem; font: 700 .75rem ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+.panel > p[role="status"] { color: #c6e8ff; font-size: .9rem; font-weight: 600; padding: 1rem; border: 1px solid #334857; background: #141d22; margin: 1rem 0 0; }
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr); gap: 1.3rem; align-items: start; }
 .split > .panel { padding: clamp(1.25rem, 2vw, 1.8rem); }
 
@@ -27,8 +28,8 @@
 .card-detail span { border: 1px solid #45514e; color: #d4e2dc; padding: .28rem .5rem; font-size: .76rem; font-weight: 650; }
 .cards .actions { border-top: 1px solid #35413e; padding-top: .85rem; margin-top: .95rem; }
 .badge { display: inline-block; flex: none; padding: .3rem .5rem; background: #1e3d2b; color: #b6f8cc; border: 1px solid #417c57; font: 750 .69rem ui-monospace, monospace; letter-spacing: .04em; }
-.badge[data-state="INACTIVO"], .badge[data-state="CANCELADO"], .badge[data-state="DESCANSO"] { background: #3a2b2a; color: #ffd6b7; border-color: #94644d; }
-.badge[data-state="MANTENIMIENTO"], .badge[data-state="PLANIFICADO"], .badge[data-state="ASIGNADO"] { background: #273a4b; color: #c6e8ff; border-color: #5687a9; }
+.badge[data-state="INACTIVO"], .badge[data-state="CANCELADO"], .badge[data-state="DESCANSO"], .badge[data-state="NO_ASIGNADO"] { background: #3a2b2a; color: #ffd6b7; border-color: #94644d; }
+.badge[data-state="MANTENIMIENTO"], .badge[data-state="PLANIFICADO"], .badge[data-state="ASIGNADO"], .badge[data-state="EN_RUTA"] { background: #273a4b; color: #c6e8ff; border-color: #5687a9; }
 
 /* Home */
 .home-hero { position: relative; overflow: hidden; min-height: 335px; padding: clamp(1.7rem, 4vw, 3.4rem); background: #182026; border: 1px solid #53636d; box-shadow: 9px 9px 0 #080b0c; }
@@ -41,7 +42,7 @@
 .hero-decoration i:nth-of-type(1) { left: 14px; top: 14px; }.hero-decoration i:nth-of-type(2) { right: 14px; top: 14px; }.hero-decoration i:nth-of-type(3) { right: 14px; bottom: 14px; }
 .module-section-heading { display: flex; justify-content: space-between; align-items: end; gap: 1rem; margin: 3rem 0 1.25rem; }
 .module-section-heading h2 { font-size: clamp(1.6rem, 2.8vw, 2.3rem); }
-.module-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.module-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
 .module-card { min-width: 0; min-height: 270px; display: flex; flex-direction: column; background: #191e20; border: 1px solid #526160; padding: 1.45rem; transition: border-color .18s ease, transform .18s ease; }
 .module-card:hover { border-color: var(--green); transform: translateY(-3px); }
 .module-card-top { display: flex; justify-content: space-between; align-items: center; }
