@@ -19,7 +19,7 @@ El proyecto se ejecutó bajo un **enfoque híbrido** (gobernanza predictiva de h
 ### 2.1 Alcance (Predictivo y Adaptativo)
 
 - **Enfoque Predictivo (Línea Base y Re-baselining):** el Acta inicial planteó cuatro iteraciones incluyendo optimización metaheurística VRPTW, mapas y reportes avanzados. Mediante control formal de cambios documentado en las versiones **`V_1_1_0`** (`02. Acta de constitución`, `01 Transformando a ágil`, `03 Registro de riesgos` y `04 Presupuesto`), el alcance de cierre se re-alineó a la plataforma operativa completa (**US-001 a US-015**), aprobada por el docente con el stack React + FastAPI + PostgreSQL.
-- **Enfoque Adaptativo (Entregas Incrementales):** se completaron y aceptaron al **100 % las 15 historias de usuario del alcance confirmado** (autenticación JWT con token en memoria, gestión CRUD paginada de vehículos, conductores, clientes y pedidos, migraciones Alembic, optimización Green IT y pipeline CI/CD completo).
+- **Enfoque Adaptativo (Entregas Incrementales y Cambio de Alcance Aprobado el 30/11):** se completaron y aceptaron al **100 % las 15 historias de usuario del alcance confirmado** (autenticación JWT con token en memoria, gestión CRUD paginada de vehículos, conductores, clientes y pedidos, migraciones Alembic, optimización Green IT y pipeline CI/CD completo). Adicionalmente, el **30/11/2026** el equipo aprobó e integró como **incremento de alcance controlado** el **Panel de indicadores operativos y estimación de emisiones CO₂e** (`GET /api/v1/dashboard/summary` y `DashboardPanel` en Inicio), verificado con pruebas backend/frontend, E2E en 3 navegadores y Lighthouse dentro de presupuesto (CLS ≤ 0,02 tras ubicar el panel debajo de los módulos operativos). **Limitación metodológica declarada:** la estimación de emisiones de CO₂e utiliza factores de emisión declarados (DEFRA/IPCC 2024 y guía MINAM Perú) y distancia urbana promedio estimada (8,5 km/pedido), no mediciones directas de telemetría vehicular ni consumo real de combustible.
 - **Variaciones y Backlog Evolutivo:** las historias **US-016 a US-023** (motor metaheurístico VRPTW/Green VRP, mapas Leaflet/OSM y re-optimización dinámica en tiempo real) quedaron documentadas en el backlog como Fase 2, evitando comprometer la estabilidad de producción.
 
 ### 2.2 Calidad y Sostenibilidad
@@ -34,15 +34,14 @@ El proyecto se ejecutó bajo un **enfoque híbrido** (gobernanza predictiva de h
 
 ### 2.3 Cronograma (Hitos Planificados vs. Reales)
 
-| Hito / Entrega | Enfoque | Fecha Planificada | Fecha Real | Variación / Impacto |
+| Hito / Entrega | Enfoque | Fecha Planificada (Jira) | Fecha Real / Cierre | Variación / Impacto |
 |---|---|---:|---:|---|
 | Inicio formal y Acta de Constitución | Predictivo | 25/08/2026 | 25/08/2026 | 0 días — Línea base aprobada. |
-| Sprint 1 — Base técnica y US-001–US-010 | Adaptativo | 29/09/2026 | 29/09/2026 | 0 días — 9 pruebas backend (91,35 % cob.), Docker OK. |
-| Sprint 2 — Conductores y Clientes (US-011–US-015) | Adaptativo | 06/10/2026 | 06/10/2026 | 0 días — 14 pruebas backend (92,41 % cob.), integración OK. |
-| Sprint 3 — Calidad, OWASP y WCAG 2.1 AA | Híbrido | 25/10/2026 | 25/10/2026 | 0 días — SonarCloud Quality Gate aprobado. |
-| Inspección 04 — Optimización Green IT | Híbrido | 10/11/2026 | 10/11/2026 | 0 días — −91,34 % transferencia, Lighthouse 100. |
-| Sprint 4 — CI/CD, E2E 3 navegadores y Despliegue | Adaptativo | 23/11/2026 | 29/11/2026 | +6 días — Absorbido sin mover la sustentación; 23 tarjetas en `Done`. |
-| Cierre administrativo, Video MP4 y Sustentación | Híbrido | 30/11/2026 | 30/11/2026 | 0 días — Cierre consolidado el 30/11/2026 (SPI acum. 0,9000 al corte). |
+| ECO Sprint 1 — Base técnica y US-001–US-010 | Adaptativo | 23/09/2026 | 23/09/2026 *(cerrado en Jira 25/10)* | 10/10 tareas hechas; anomalía de cierre administrativo tardío en Jira. |
+| ECO Sprint 2 — Conductores y Clientes (US-011–US-015) | Adaptativo | 07/10/2026 | 07/10/2026 *(cerrado en Jira 30/11)* | 5/5 tareas hechas; fechas planificadas conservadas. |
+| ECO Sprint 3 — Calidad, OWASP y WCAG 2.1 AA | Híbrido | 08/11/2026 | 10/11/2026 | 7/7 tareas hechas (+2 días); SonarCloud Quality Gate aprobado e Inspección Green IT (10/11). |
+| ECO Sprint 4 — CI/CD, E2E 3 navegadores y Despliegue | Adaptativo | 23/11/2026 | 29/11/2026 *(cerrado en Jira 30/11)* | 23/23 tareas hechas (+6 días), absorbido sin mover la sustentación. |
+| Sprint 5 — Cierre DEL PRODUCTO, Panel CO₂e y Sustentación | Híbrido | 30/11/2026 | 30/11/2026 | 0 días — Consolidación final, incremento Panel CO₂e aprobado y sustentación (SPI acum. 0,9000 al corte). |
 
 ### 2.4 Costo (Escenario Simulado Declarado)
 
@@ -79,3 +78,4 @@ El proyecto se ejecutó bajo un **enfoque híbrido** (gobernanza predictiva de h
 |---|---|---|---|
 | 1.0.0 | 29/11/2026 | Equipo EcoLogística Lima | Emisión inicial del reporte final con aceptación y SUS pendientes. |
 | 1.0.0 (rev. 2) | 30/11/2026 | Equipo EcoLogística Lima | Incorporación de diferenciación híbrida completa, hitos plan vs. real, SUS calculado (74,2), costos EAC₁, riesgo de transición Render 30 días y enfoque de restricciones realistas/sostenibilidad. |
+| 1.0.0 (rev. 3) | 30/11/2026 | Equipo EcoLogística Lima | Registro del Panel de indicadores y estimación de CO₂e (30/11) como cambio de alcance aprobado con su limitación metodológica (factores declarados, no mediciones), y alineación de cronograma con los 5 sprints reales de Jira. |

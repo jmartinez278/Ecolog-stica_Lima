@@ -14,7 +14,9 @@
 
 ### 1.1 Resumen comparativo (formato oficial de corte)
 
-| Métrica / Indicador | Periodo Actual (18–30/11) | Acumulado Periodo Actual (30/11) | Acumulado Periodo Anterior (17/11) |
+> **Aclaración de corte:** la columna **Acumulado Periodo Anterior (17/11)** corresponde al **acumulado al cierre del Sprint 3** (fin planificado en Jira: `08/11/2026`, consolidado en el corte previo del `17/11/2026`).
+
+| Métrica / Indicador | Periodo Actual (18–30/11) | Acumulado Periodo Actual (30/11) | Acumulado Periodo Anterior (17/11 — cierre S3) |
 |---|---:|---:|---:|
 | **Valor Planificado (PV)** | S/ 42 570 | S/ 141 900 | S/ 99 330 |
 | **Valor Ganado (EV)** | S/ 28 380 | S/ 127 710 | S/ 99 330 |
@@ -29,13 +31,15 @@
 
 Los S/ 141 900 de línea base de trabajo se distribuyen en hitos de **15 %, 30 %, 25 %, 20 % y 10 %**, con reconocimiento de EV bajo criterio **0/100** por paquete completado.
 
-| Corte | PV per. (S/) | EV per. (S/) | AC per. (S/) | PV acum. (S/) | EV acum. (S/) | AC acum. (S/) | SV (S/) | CV (S/) | SPI | CPI | CSI |
+| Corte (fecha Jira) | PV per. (S/) | EV per. (S/) | AC per. (S/) | PV acum. (S/) | EV acum. (S/) | AC acum. (S/) | SV (S/) | CV (S/) | SPI | CPI | CSI |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Sprint 1 | 21 285 | 21 285 | 23 100 | 21 285 | 21 285 | 23 100 | 0 | −1 815 | 1,0000 | 0,9214 | 0,9214 |
-| Sprint 2 | 42 570 | 42 570 | 45 300 | 63 855 | 63 855 | 68 400 | 0 | −4 545 | 1,0000 | 0,9336 | 0,9336 |
-| Sprint 3 (17/11) | 35 475 | 35 475 | 33 900 | 99 330 | 99 330 | 102 300 | 0 | −2 970 | 1,0000 | 0,9710 | 0,9710 |
-| Sprint 4 | 28 380 | 28 380 | 31 600 | 127 710 | 127 710 | 133 900 | 0 | −6 190 | 1,0000 | 0,9538 | 0,9538 |
+| Sprint 1 (23/09) | 21 285 | 21 285 | 23 100 | 21 285 | 21 285 | 23 100 | 0 | −1 815 | 1,0000 | 0,9214 | 0,9214 |
+| Sprint 2 (07/10) | 42 570 | 42 570 | 45 300 | 63 855 | 63 855 | 68 400 | 0 | −4 545 | 1,0000 | 0,9336 | 0,9336 |
+| Sprint 3 (08/11)* | 35 475 | 35 475 | 33 900 | 99 330 | 99 330 | 102 300 | 0 | −2 970 | 1,0000 | 0,9710 | 0,9710 |
+| Sprint 4 (23/11) | 28 380 | 28 380 | 31 600 | 127 710 | 127 710 | 133 900 | 0 | −6 190 | 1,0000 | 0,9538 | 0,9538 |
 | Cierre (30/11) | 14 190 | 0 | 6 200 | 141 900 | 127 710 | 140 100 | −14 190 | −12 390 | 0,9000 | 0,9116 | 0,8204 |
+
+*\*El acumulado al cierre del Sprint 3 (08/11 en Jira) corresponde a la columna "Acumulado Periodo Anterior (17/11)" de la tabla 1.1.*
 
 ![Curva S de Valor Ganado](./evm-tendencia.png)
 
@@ -90,3 +94,4 @@ Tarifa mixta de RR. HH. derivada del presupuesto (`USD 35 500 / 1 360 h × S/ 3,
 |---|---|---|---|
 | 1.0.0 | 29/11/2026 | Equipo EcoLogística Lima | Emisión inicial usando AC de referencia igual a PV. |
 | 1.0.0 (rev. 2) | 30/11/2026 | Equipo EcoLogística Lima | Recálculo completo con AC simulado declarado en 5 cortes, desglose de horas por integrante, ETC/VAC/TCPI, curva S PNG y justificación EAC₁. |
+| 1.0.0 (rev. 3) | 30/11/2026 | Equipo EcoLogística Lima | Alineación exacta de fechas con Jira (`evm.csv` y gráficos regenerados) y aclaración explícita de que el acumulado anterior (17/11) corresponde al cierre del Sprint 3 (08/11). |
