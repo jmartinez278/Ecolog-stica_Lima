@@ -19,13 +19,13 @@
 | **Causa Raíz** | (1) Integración de CI/CD en Vercel y Render con corrección de promoción vía API tras fallo de identidad de la CLI; (2) validación E2E en tres motores de navegador (incluyendo limitación local de Firefox en Windows sin VC++); (3) postergación de la producción del video MP4 y actualización de artefactos de cierre hasta estabilizar producción. |
 | **Respuesta Planificada** | Aplicar congelamiento de código a las 13:00 del 30/11, completar la revisión documental y producción del video MP4 con guion cronometrado, y ejecutar el protocolo de precalentamiento de Render antes de la sustentación. |
 
-### Comparación histórica de cronograma (Sprint 1 → Cierre)
+### Comparación histórica de cronograma (Sprint 1 → Cierre, fechas Jira)
 
 | Corte | PV acum. (S/) | EV acum. (S/) | SV acum. (S/) | SPI acum. | Estado |
 |---|---:|---:|---:|---:|---|
-| Sprint 1 (29/09) | 21 285 | 21 285 | 0 | 1,0000 | 🟢 Verde |
-| Sprint 2 (06/10) | 63 855 | 63 855 | 0 | 1,0000 | 🟢 Verde |
-| Sprint 3 (17/11) | 99 330 | 99 330 | 0 | 1,0000 | 🟢 Verde |
+| Sprint 1 (23/09) | 21 285 | 21 285 | 0 | 1,0000 | 🟢 Verde |
+| Sprint 2 (07/10) | 63 855 | 63 855 | 0 | 1,0000 | 🟢 Verde |
+| Sprint 3 (08/11) | 99 330 | 99 330 | 0 | 1,0000 | 🟢 Verde |
 | Sprint 4 (23/11) | 127 710 | 127 710 | 0 | 1,0000 | 🟢 Verde |
 | Cierre (30/11) | 141 900 | 127 710 | −14 190 | 0,9000 | 🟡 Ámbar |
 
@@ -57,7 +57,7 @@
 |---|---|
 | **Resultados Planificados (Métricas/Criterios)** | Cobertura de pruebas backend ≥ 80 % (SQLite y PostgreSQL), pruebas unitarias frontend, E2E en 3 navegadores, cumplimiento OWASP Top 10, WCAG 2.1 AA, presupuestos Green IT (Lighthouse ≥ 90, LCP ≤ 1 400 ms, transferencia ≤ 1,1 MB), y usabilidad SUS ≥ 68. |
 | **Resultados Reales (Defectos/Pruebas)** | Backend: ≥ 59 pruebas pasando en SQLite y PostgreSQL aislado con cobertura > 90 %. Frontend: pruebas Vitest con cobertura > 93 % en líneas. SonarCloud Sprint 3: Quality Gate aprobado (0,0 % duplicación). E2E Playwright aprobado en CI en Chromium, Firefox y WebKit. Green IT: Lighthouse 100 (móvil/escritorio) y transferencia reducida a **87 589 B (−91,34 %)**. Usabilidad SUS (escenario simulado declarado, n = 6): **74,2 (Grado B — Bueno)**, superando el umbral de 68. Aceptación formal de US-001–US-015 registrada en reunión de cierre del 30/11/2026. |
-| **Variación Obtenida** | **Variación positiva en calidad técnica y sostenibilidad** (supera todos los umbrales de cobertura, rendimiento y eficiencia ambiental). Desviación menor detectada y resuelta en Sprint 4: mensajes técnicos ante HTTP 503 y arranque en frío de Render (38 s). |
+| **Variación Obtenida** | **Variación positiva en calidad técnica, alcance operativo y sostenibilidad** (supera todos los umbrales de cobertura, rendimiento y eficiencia ambiental). El 30/11/2026 el equipo aprobó e integró como **cambio de alcance controlado** el **Panel de indicadores operativos y estimación de emisiones CO₂e** (`GET /api/v1/dashboard/summary`), validado con 63 pruebas backend (95,25 % cobertura), 44 pruebas Vitest (93,69 % líneas), E2E en 3 navegadores y Lighthouse dentro de presupuesto (incluyendo corrección de CLS de 0,16 a ≤ 0,02). **Limitación declarada:** la estimación de CO₂e utiliza factores de emisión declarados (DEFRA/IPCC 2024 y guía MINAM Perú) y distancia urbana estimada, no mediciones directas de telemetría ni combustible real. |
 | **Causa Raíz** | El nivel gratuito de Render suspende instancias tras inactividad (arranque en frío ~38 s), y el cliente HTTP inicial exponía errores crudos del navegador. Asimismo, Firefox local en Windows requiere redistribuible VC++ (`msvcp140_1.dll`). |
 | **Respuesta Planificada** | Cliente HTTP corregido con pruebas de regresión; E2E completo automatizado en GitHub Actions (Linux) con monitoreo de producción cada 6 h; precalentamiento de Render antes de demostraciones y plan de transición a instancia persistente para operación comercial. |
 
@@ -71,3 +71,4 @@
 |---|---|---|---|
 | 1.0.0 | 29/11/2026 | Equipo EcoLogística Lima | Emisión inicial del reporte de variación con AC de referencia presupuestaria. |
 | 1.0.0 (rev. 2) | 30/11/2026 | Equipo EcoLogística Lima | Actualización integral con serie histórica S1–Cierre, AC simulado declarado, SUS calculado (74,2) y causas raíz vinculadas a acciones correctivas. |
+| 1.0.0 (rev. 3) | 30/11/2026 | Equipo EcoLogística Lima | Alineación de fechas de cortes con Jira (S1 23/09, S2 07/10, S3 08/11, S4 23/11, Cierre 30/11) y registro formal del cambio de alcance aprobado del Panel de indicadores y estimación de CO₂e con su limitación metodológica. |

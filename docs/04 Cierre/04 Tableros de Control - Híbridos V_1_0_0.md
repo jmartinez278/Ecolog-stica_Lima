@@ -50,12 +50,12 @@
 
 ### 3.3 Relación Costo–Cronograma (SPI vs. CPI con tamaño CSI)
 
-| Corte | SPI (X) | CPI (Y) | CSI (SPI × CPI, tamaño) | Lectura |
+| Corte (fecha Jira) | SPI (X) | CPI (Y) | CSI (SPI × CPI, tamaño) | Lectura |
 |---|---:|---:|---:|---|
-| Sprint 1 | 1,0000 | 0,9214 | 0,9214 | Arranque con curva de aprendizaje |
-| Sprint 2 | 1,0000 | 0,9336 | 0,9336 | Recuperación parcial de eficiencia |
-| Sprint 3 (17/11) | 1,0000 | 0,9710 | 0,9710 | Mejor eficiencia de costo del proyecto |
-| Sprint 4 | 1,0000 | 0,9538 | 0,9538 | Esfuerzo adicional CI/CD y Green IT |
+| Sprint 1 (23/09) | 1,0000 | 0,9214 | 0,9214 | Arranque con curva de aprendizaje |
+| Sprint 2 (07/10) | 1,0000 | 0,9336 | 0,9336 | Recuperación parcial de eficiencia |
+| Sprint 3 (08/11) | 1,0000 | 0,9710 | 0,9710 | Mejor eficiencia de costo del proyecto (corte previo 17/11) |
+| Sprint 4 (23/11) | 1,0000 | 0,9538 | 0,9538 | Esfuerzo adicional CI/CD y Green IT |
 | Cierre (30/11) | 0,9000 | 0,9116 | 0,8204 | Desplazamiento puntual por paquete de cierre |
 
 ![Gráfico de Burbujas SPI vs CPI con tamaño CSI](./burbujas-spi-cpi-csi.png)
@@ -78,3 +78,4 @@
 |---|---|---|---|
 | 1.0.0 | 29/11/2026 | Equipo EcoLogística Lima | Versión inicial con gráficos Mermaid y AC igual a PV. |
 | 1.0.0 (rev. 2) | 30/11/2026 | Equipo EcoLogística Lima | Gráficos PNG reproducibles generados desde CSV (Curva S, Burbujas 5 cortes, Gauges SPI/CPI/CSI), umbrales RAG explícitos y datos simulados declarados. |
+| 1.0.0 (rev. 3) | 30/11/2026 | Equipo EcoLogística Lima | Alineación de fechas de cortes con Jira (S1 23/09, S2 07/10, S3 08/11, S4 23/11, Cierre 30/11) y regeneración de gráficos PNG desde `evm.csv`. |

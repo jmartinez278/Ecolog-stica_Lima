@@ -15,7 +15,12 @@
 
 - **Análisis de velocidad y tasa de finalización:**
   - En el Sprint 4 (09/11 – 23/11 planificado), el lote comparable inició con 22 tarjetas, descendió a 16 actividades pendientes al 17/11 y alcanzó **0 actividades pendientes** al 29/11 (cierre efectivo en +6 días respecto a la línea ideal del 23/11).
-  - **Evolución histórica Sprints 1–4:** Sprint 1 entregó US-001 a US-010 (9 pruebas backend, 91,35 % cobertura); Sprint 2 entregó US-011 a US-015 (14 pruebas, 92,41 %); Sprint 3 cerró calidad SonarCloud, OWASP y WCAG; Sprint 4 integró Green IT (−91,34 % transferencia), CI/CD Vercel/Render y E2E Playwright en 3 navegadores.
+  - **Evolución histórica en Jira (5 sprints registrados):**
+    - **ECO Sprint 1 (09/09 – 23/09):** 10/10 actividades completadas (US-001 a US-010, 9 pruebas backend, 91,35 % cobertura; cerrado en Jira el 25/10).
+    - **ECO Sprint 2 (23/09 – 07/10):** 5/5 actividades completadas (US-011 a US-015, 14 pruebas, 92,41 % cobertura; cerrado en Jira el 30/11 conservando fechas planificadas).
+    - **ECO Sprint 3 (25/10 – 08/11):** 7/7 actividades completadas (SonarCloud, OWASP y WCAG; cerrado el 10/11).
+    - **ECO Sprint 4 (09/11 – 23/11):** 23/23 actividades completadas (Green IT −91,34 %, CI/CD Vercel/Render y E2E Playwright; cerrado el 30/11).
+    - **Sprint 5 — Cierre DEL PRODUCTO (17/11 – 30/11):** 10 actividades en curso al corte (sprint sin iniciar formalmente en Jira; consolidación documental y audiovisual).
   - **Observación técnica de Jira:** las tarjetas del Sprint 4 carecieron inicialmente de Story Points asignados en el tablero, generando la advertencia de estimaciones faltantes en la vista nativa de Jira; el seguimiento se respaldó en conteo de tarjetas comparables y se documentó como lección aprendida.
 
 ## 2. Burnup Chart (Trabajo Completado y Cambios de Alcance)
@@ -84,3 +89,4 @@ Escala de 1 (muy negativo) a 5 (muy positivo) para los **5 integrantes** del equ
 |---|---|---|---|
 | 1.0.0 | 29/11/2026 | Equipo EcoLogística Lima | Emisión inicial con Mood Chart vacío (3 integrantes) y acuerdos pendientes de confirmar. |
 | 1.0.0 (rev. 2) | 30/11/2026 | Equipo EcoLogística Lima | Mood Chart completo (5 integrantes + gráfico PNG), acta de acuerdos de reunión de cierre del 30/11/2026, aceptación PO y trazabilidad histórica S1–S4. |
+| 1.0.0 (rev. 3) | 30/11/2026 | Equipo EcoLogística Lima | Alineación de fechas y estado real de los 5 sprints de Jira (S1 23/09, S2 07/10, S3 08/11, S4 23/11, Sprint 5 Cierre 17/11–30/11). |
