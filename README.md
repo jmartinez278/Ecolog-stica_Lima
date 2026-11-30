@@ -381,9 +381,9 @@ Los siete entregables se encuentran en `docs/04 Cierre/`. Cada informe incluye u
 
 ## Evidencia Audiovisual
 
-La evidencia audiovisual del proyecto (Elevator Pitch ~1 min + Demostración Funcional ~4 min) se aloja en `docs/05 Video proyecto/`:
+La evidencia audiovisual del proyecto (Elevator Pitch ~1 min + Demostración Funcional ~4 min, 1080p HD, 4 min 47 s) se aloja en `docs/05 Video proyecto/`:
 
-- `docs/05 Video proyecto/EcoLogistica Lima - Pitch y Demo V_1_0_0.mp4`
+- [EcoLogistica Lima - Pitch y Demo V_1_0_0.mp4](<docs/05 Video proyecto/EcoLogistica Lima - Pitch y Demo V_1_0_0.mp4>)
 
 ## Despliegue y CI/CD
 
