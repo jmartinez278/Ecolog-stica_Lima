@@ -1,0 +1,50 @@
+[
+  {
+    "participante": "P1",
+    "rol": "Director de Proyecto / PO (simulado)",
+    "experiencia": "Alta",
+    "tareas": {"t1": "si", "t2": "si", "t3": "si", "t4": "si", "t5": "si"},
+    "items": [4, 2, 4, 2, 4, 2, 4, 2, 4, 2],
+    "comentario": "Flujo claro y rápido; el panel de inicio facilita validar la operación diaria."
+  },
+  {
+    "participante": "P2",
+    "rol": "Desarrollador Backend / DevOps (simulado)",
+    "experiencia": "Alta",
+    "tareas": {"t1": "si", "t2": "si", "t3": "si", "t4": "si", "t5": "si"},
+    "items": [4, 2, 4, 1, 4, 2, 4, 2, 4, 2],
+    "comentario": "Buena respuesta tras el calentamiento de la API; formularios consistentes."
+  },
+  {
+    "participante": "P3",
+    "rol": "Desarrollador Frontend / UX (simulado)",
+    "experiencia": "Media",
+    "tareas": {"t1": "si", "t2": "si", "t3": "si", "t4": "si", "t5": "ayuda"},
+    "items": [4, 2, 4, 2, 4, 2, 4, 2, 4, 3],
+    "comentario": "Interfaz limpia y accesible; se recomienda agregar filtros guardados en futuras versiones."
+  },
+  {
+    "participante": "P4",
+    "rol": "QA / Pruebas (simulado)",
+    "experiencia": "Media",
+    "tareas": {"t1": "si", "t2": "si", "t3": "si", "t4": "ayuda", "t5": "si"},
+    "items": [4, 2, 3, 2, 4, 2, 4, 2, 4, 2],
+    "comentario": "Mensajes de error mejorados en Sprint 4; útil tener confirmación visual en pedidos."
+  },
+  {
+    "participante": "P5",
+    "rol": "Arquitectura / Datos (simulado)",
+    "experiencia": "Alta",
+    "tareas": {"t1": "si", "t2": "si", "t3": "si", "t4": "si", "t5": "si"},
+    "items": [4, 2, 4, 2, 4, 2, 4, 2, 4, 2],
+    "comentario": "Paginación estable y sin sobrecarga de datos en listados largos."
+  },
+  {
+    "participante": "P6",
+    "rol": "Operador Logístico Piloto (simulado)",
+    "experiencia": "Baja",
+    "tareas": {"t1": "si", "t2": "si", "t3": "ayuda", "t4": "si", "t5": "si"},
+    "items": [4, 2, 4, 2, 4, 2, 3, 2, 4, 2],
+    "comentario": "Sencillo de aprender sin capacitación extensa; el arranque inicial de la API tardó unos segundos."
+  }
+]

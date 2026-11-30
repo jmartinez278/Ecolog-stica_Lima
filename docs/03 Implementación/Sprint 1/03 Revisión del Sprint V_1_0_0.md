@@ -28,7 +28,7 @@
 | US-009 Registrar conductor | Alta con licencia y disponibilidad | Registro válido, inválido y licencia duplicada | Pendiente de aprobación BDD/DoD |
 | US-010 Consultar conductores | Lista, detalle y filtro `disponible=true` | Disponibles y resultado vacío si ninguno lo está | Pendiente de aprobación BDD/DoD |
 
-La referencia oficial para aprobar cada escenario es [Transformando a ágil, US-001 a US-010 y DoD](../../02%20Planificación/01%20Transformando%20a%20ágil%20V_1_0_1.md). Las pruebas se encuentran en `src/backend/tests/test_vehicles.py`, `test_orders.py`, `test_drivers.py`, `test_auth.py` y `src/frontend/src/App.test.tsx`. Los resultados ejecutados el 29/09/2026 y sus límites constan en el [informe de estado](01%20Informe%20de%20estado%20del%20proyecto%20V_1_0_0.md).
+La referencia oficial para aprobar cada escenario es [Transformando a ágil, US-001 a US-010 y DoD](../../02%20Planificación/01%20Transformando%20a%20ágil%20V_1_1_0.md). Las pruebas se encuentran en `src/backend/tests/test_vehicles.py`, `test_orders.py`, `test_drivers.py`, `test_auth.py` y `src/frontend/src/App.test.tsx`. Los resultados ejecutados el 29/09/2026 y sus límites constan en el [informe de estado](01%20Informe%20de%20estado%20del%20proyecto%20V_1_0_0.md).
 
 ## Demostración del trabajo completado
 

@@ -1,0 +1,277 @@
+/* Operational & sustainability dashboard */
+.dashboard-section { margin-top: 2.25rem; }
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+.dashboard-header h2 {
+  font-size: clamp(1.5rem, 2.5vw, 2.05rem);
+  letter-spacing: -.04em;
+  line-height: 1.15;
+  margin: 0;
+}
+.dashboard-subtitle {
+  color: var(--muted);
+  font-size: .95rem;
+  margin: .45rem 0 0;
+  max-width: 44rem;
+}
+.dashboard-refresh {
+  min-height: 44px;
+  padding: .55rem 1rem;
+  background: #2b3535;
+  color: #edf8f1;
+  border: 1px solid #637473;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: .88rem;
+  white-space: nowrap;
+  transition: background .18s ease, border-color .18s ease;
+}
+.dashboard-refresh:hover:not(:disabled) {
+  background: #3a4847;
+  border-color: var(--green);
+}
+
+.dashboard-loading {
+  color: #c6e8ff;
+  font-size: .9rem;
+  font-weight: 600;
+}
+.dashboard-error {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.25rem;
+  background: #382427;
+  border: 1px solid #ff7b80;
+  color: #ffd9d9;
+}
+.dashboard-error p { margin: 0; font-weight: 600; }
+.dashboard-error button {
+  min-height: 44px;
+  padding: .55rem 1rem;
+  border-radius: 4px;
+  border: 1px solid #ff9fa3;
+  background: #4e2d31;
+  color: #fff2f2;
+  font-weight: 750;
+}
+.dashboard-error button:hover { background: #64393f; }
+
+/* 4 KPI cards */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+.kpi-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 1.25rem 1.3rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: 6px 6px 0 #080b0cb8;
+}
+.kpi-label {
+  color: var(--muted);
+  font-size: .82rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.kpi-value {
+  margin-top: .55rem;
+  font-size: clamp(1.85rem, 2.8vw, 2.35rem);
+  font-weight: 900;
+  letter-spacing: -.035em;
+  line-height: 1.05;
+  color: #f4f7f5;
+  font-variant-numeric: tabular-nums;
+}
+.kpi-denom {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--muted);
+  margin-left: .12rem;
+}
+.kpi-meta {
+  color: #c5d1cd;
+  font-size: .84rem;
+  margin: .55rem 0 1rem;
+  font-variant-numeric: tabular-nums;
+}
+.kpi-action {
+  margin-top: auto;
+  align-self: flex-start;
+  border: 0;
+  border-bottom: 2px solid var(--green);
+  background: transparent;
+  color: #d9ffe7;
+  padding: .15rem 0 .25rem;
+  font-size: .84rem;
+  font-weight: 750;
+}
+.kpi-action:hover { color: var(--green); }
+.kpi-skeleton {
+  min-height: 162px;
+  background: linear-gradient(90deg, #191e20 25%, #232b2d 50%, #191e20 75%);
+  background-size: 200% 100%;
+  animation: dashboard-shimmer 1.4s ease-in-out infinite;
+}
+@keyframes dashboard-shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Emissions highlight panel */
+.emissions-card {
+  margin-top: 1.25rem;
+  padding: clamp(1.25rem, 2.2vw, 1.75rem);
+  background: #15211c;
+  border-color: #36694d;
+}
+.emissions-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.emissions-title-row {
+  display: flex;
+  align-items: start;
+  gap: .8rem;
+  min-width: 0;
+}
+.emissions-icon {
+  flex: none;
+  color: var(--green);
+  margin-top: .2rem;
+}
+.emissions-card h3 {
+  margin: 0;
+  font-size: clamp(1.25rem, 1.9vw, 1.55rem);
+  letter-spacing: -.03em;
+  color: #f4f7f5;
+}
+.emissions-lead {
+  margin: .35rem 0 0;
+  color: #c2dbd0;
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+}
+.emissions-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .85rem;
+  margin-top: 1.25rem;
+}
+.emissions-stat {
+  padding: .95rem 1.05rem;
+  background: #111916;
+  border: 1px solid #2d4d3c;
+  min-width: 0;
+}
+.emissions-stat-highlight {
+  background: #162a20;
+  border-color: var(--green);
+}
+.emissions-stat-label {
+  display: block;
+  color: #b4cec2;
+  font-size: .8rem;
+  font-weight: 700;
+}
+.emissions-stat-value {
+  display: block;
+  margin-top: .35rem;
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  font-weight: 850;
+  color: #f4f7f5;
+  font-variant-numeric: tabular-nums;
+}
+.emissions-stat-highlight .emissions-stat-value {
+  color: #9df8bf;
+}
+.emissions-footnote {
+  margin: 1rem 0 0;
+  padding-top: .85rem;
+  border-top: 1px solid #2a4738;
+  color: #b7cfc4;
+  font-size: .8rem;
+  line-height: 1.5;
+}
+
+/* Horizontal bar charts */
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+.chart-panel {
+  padding: clamp(1.2rem, 2vw, 1.6rem);
+}
+.chart-panel h3 {
+  margin: 0;
+  font-size: clamp(1.15rem, 1.7vw, 1.4rem);
+  letter-spacing: -.03em;
+}
+.bar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: .8rem;
+}
+.bar-row-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .75rem;
+  margin-bottom: .35rem;
+  font-size: .86rem;
+  font-weight: 650;
+  color: #e2ece8;
+}
+.bar-value {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.bar-track {
+  height: 10px;
+  width: 100%;
+  background: #111719;
+  border: 1px solid #354242;
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  min-width: 0;
+  transition: width .25s ease;
+}
+.bar-fill-green { background: var(--green); }
+.bar-fill-blue { background: var(--blue); }
+.bar-fill-warn { background: #e89b6c; }
+.bar-fill-muted { background: #7f948e; }
+
+@media (max-width: 1050px) {
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 850px) {
+  .charts-grid { grid-template-columns: 1fr; }
+  .emissions-metrics { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .dashboard-header { flex-direction: column; align-items: start; }
+  .kpi-grid { grid-template-columns: 1fr; }
+}

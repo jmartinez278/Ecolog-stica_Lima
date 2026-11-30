@@ -1,6 +1,7 @@
 import type { Page } from '../types'
+import { DashboardPanel } from '../components/dashboard/DashboardPanel'
 
-export function HomePage({ onNavigate }: { onNavigate: (page: Page) => void }) {
+export function HomePage({ token, onNavigate }: { token: string; onNavigate: (page: Page) => void }) {
   const modules: { number: string; title: Page; description: string }[] = [
     { number: '01', title: 'Vehículos', description: 'Gestiona la flota, sus capacidades y estados.' },
     { number: '02', title: 'Pedidos', description: 'Organiza las entregas y sus ventanas de tiempo.' },
@@ -10,7 +11,7 @@ export function HomePage({ onNavigate }: { onNavigate: (page: Page) => void }) {
   return <section>
     <div className="home-hero"><p className="eyebrow"><span className="eyebrow-mark" /> PANEL / OPERACIÓN LOGÍSTICA</p>
       <h1>Inicio<span className="heading-dot" aria-hidden="true">.</span></h1>
-      <p>Un espacio para mantener tu operación en movimiento. Elige un módulo para empezar.</p>
+      <p>Monitorea la operación diaria, controla la flota y evalúa la huella de carbono estimada.</p>
       <div className="hero-decoration" aria-hidden="true"><span>EL</span><i /><i /><i /></div>
     </div>
     <div className="module-section-heading"><div><p className="panel-label">ESPACIO DE TRABAJO</p><h2>Módulos operativos</h2></div><span className="edition-tag">04 MÓDULOS DISPONIBLES</span></div>
@@ -21,5 +22,6 @@ export function HomePage({ onNavigate }: { onNavigate: (page: Page) => void }) {
         <button type="button" className="module-link" onClick={() => onNavigate(module.title)}>Abrir {module.title.toLowerCase()} <span aria-hidden="true">→</span></button>
       </article>
     )}</div>
+    <DashboardPanel token={token} onNavigate={onNavigate} />
   </section>
 }

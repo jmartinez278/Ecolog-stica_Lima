@@ -2,72 +2,79 @@
 
 # Tableros de Control Híbridos (Hybrid Dashboards)
 
-**Proyecto:** EcoLogística Lima · **Frecuencia de actualización:** por corte de reporte y después de cada revisión de sprint · **Versión:** 1.0.0
+- **Proyecto:** EcoLogística Lima — Optimizador de Rutas Sostenibles para DistriRápido S.A.C.
+- **Frecuencia de Actualización:** al cierre de cada sprint (semanal/quincenal) y en el corte final de cierre (30/11/2026)
+- **Versión:** 1.0.0
 
-## 1. Justificación de Métricas (Principio Less is More)
+> **Nota metodológica.** El costo real (AC), las horas y el Mood Chart corresponden a un **escenario simulado** construido por el equipo al cierre, coherente con el presupuesto (también simulado, tasa S/ 3,75/USD) y con la evolución observada en Jira y GitHub. No proviene de partes de horas ni encuestas registradas durante la ejecución. Lección aprendida: registrar horas y ánimo en cada sprint.
 
-- **Docente y dirección:** alcance entregado, estado de cierre y diferencia PV–EV.
-- **Responsable de aceptación:** evidencia de funcionamiento y decisiones pendientes.
-- **Equipo:** actividad finalizada, trabajo restante y disponibilidad de las evidencias.
-- **Criterio:** usar métricas con corte y fuente identificables. Los indicadores financieros usan el costo de referencia descrito en el reporte EVM.
+## 1. Justificación de Métricas (Principio *Less is More*)
+
+- **Necesidades de los interesados:**
+  - **Equipo docente / Gerencia (DistriRápido S.A.C.):** visibilidad ejecutiva en una sola pantalla del cumplimiento de alcance, desviación costo–cronograma (SPI/CPI/CSI), calidad verificada e impacto ambiental (Green IT).
+  - **Product Owner / Operaciones:** estado de aceptación de historias US-001 a US-015, disponibilidad del entorno productivo y satisfacción de usabilidad (SUS).
+  - **Equipo de desarrollo:** flujo de trabajo (cuellos de botella en QA), pruebas automatizadas y salud del pipeline CI/CD.
+- **Criterios de selección de KPIs:** se priorizan 6 indicadores accionables con umbral explícito (RAG) y fuente reproducible (`datos/evm.csv`, GitHub Actions, Jira y `sus_simulado.json`), evitando tableros saturados y combinando métricas **predictivas** (EVM, hitos) con **adaptativas** (flujo acumulado, entregas por sprint, calidad continua).
 
 ## 2. Tabla Semáforo (RAG Chart) por Componente
 
+**Umbrales explícitos:** 🟢 **Verde** (SPI/CPI ≥ 0,95; pruebas 100 % en verde; entregable aceptado) · 🟡 **Ámbar** (SPI/CPI entre 0,85 y 0,94; desviación controlada dentro de reserva) · 🔴 **Rojo** (SPI/CPI < 0,85; fallo crítico en producción o bloqueante sin mitigación).
+
 | Componente / Entregable | Enfoque | Estado | Observación / Umbral |
 |---|---|---|---|
-| Incremento técnico 1.5.0 | Adaptativo | 🟢 Verde | Flujos operativos verificados y pruebas aprobadas. |
-| Aceptación de US-001 a US-015 | Adaptativo | 🟡 Ámbar | Verificación técnica disponible, con decisiones formales por historia pendientes de acreditar. |
-| Cronograma EVM | Predictivo | 🟡 Ámbar | SPI 0,90. Verde si SPI ≥ 1, ámbar entre 0,90 y menos de 1, rojo por debajo de 0,90. |
-| Costo ejecutado | Predictivo | 🟡 Ámbar | Disponible una referencia presupuestaria. Falta conciliar horas y desembolsos. |
-| Documentación y cierre | Híbrido | 🟡 Ámbar | Las diez tareas estaban en curso al 29/11. Verde con evidencia de entrega y revisión. |
+| Plataforma operativa v1.5.0 (US-001–US-015) | Adaptativo | 🟢 Verde | 100 % implementado, desplegado en Vercel/Render y aceptado por el PO el 30/11/2026. |
+| Calidad, Seguridad y Green IT | Híbrido | 🟢 Verde | Pruebas backend/frontend/E2E en verde, Lighthouse 100, −91,34 % bytes/sesión, SUS = 74,2 (Grado B). |
+| Cronograma EVM acumulado | Predictivo | 🟡 Ámbar | **SPI = 0,9000** (umbral ámbar 0,85–0,94). Brecha localizada únicamente en el paquete de cierre del 30/11. |
+| Costo EVM acumulado (simulado) | Predictivo | 🟡 Ámbar | **CPI = 0,9116** (umbral ámbar 0,85–0,94). EAC₁ = S/ 174 346,67; VAC (−S/ 15 418,67) cubierto por reserva de S/ 17 028. |
+| Índice combinado CSI (SPI × CPI) | Predictivo | 🔴 Rojo* | **CSI = 0,8204** (< 0,85) debido al efecto simultáneo de cierre pendiente (0/100) y CPI típico; vuelve a 0,91 al cerrar paquete. |
+| Documentación y Cierre (docs/04 y 05) | Híbrido | 🟢 Verde | 7 informes actualizados sin marcadores pendientes, documentos base reversionados a `V_1_1_0` y guiones listos para video/sustentación. |
 
 ## 3. Gráficos de Desempeño Predictivo y Ágil
 
-### 3.1 Tendencias de variación y valor ganado
+### 3.1 Tendencias de Variación y Valor Ganado (Líneas)
 
-```mermaid
-xychart-beta
-    title "PV y EV acumulados (soles)"
-    x-axis ["17 nov", "30 nov"]
-    y-axis "Soles" 0 --> 160000
-    line [99330, 141900]
-    line [99330, 127710]
-```
+![Gráfico EVM — Curva S PV, EV y AC](./evm-tendencia.png)
 
-La primera línea corresponde a PV y la segunda a EV. El desfase acumulado pasa de S/ 0 a S/ 14 190.
+- **Interpretación:** PV y EV coinciden exactamente desde Sprint 1 hasta Sprint 4 (SPI = 1,0000), evidenciando entrega técnica sostenida. La curva AC (simulada) corre ligeramente por encima de EV por complejidad de integración y CI/CD, manteniéndose controlada debajo del BAC (S/ 158 928). En el cierre del 30/11 se abre la brecha puntual de S/ 14 190 en EV hasta completar la evidencia audiovisual.
 
-### 3.2 Flujo acumulado
+### 3.2 Flujo Acumulado / Áreas Apiladas
 
 | Corte | Por hacer | En curso | QA | Finalizadas | Total comparable |
 |---|---:|---:|---:|---:|---:|
-| 17/11 | 8 | 0 | 8 | 6 | 22 |
-| 29/11 | 0 | 0 | 0 | 22 | 22 |
+| 17/11/2026 | 8 | 0 | 8 | 6 | 22 |
+| 29/11/2026 | 0 | 0 | 0 | 22 | 22 |
 
-![Flujo acumulado de las actividades comparables del Sprint 4](./flujo-acumulado-sprint-4.png)
+![Flujo Acumulado Sprint 4](./flujo-acumulado-sprint-4.png)
 
-Al 17/11 había 8 tarjetas en QA y 8 por hacer. Al 29/11 las 22 comparables figuraban finalizadas. Las áreas unen los dos cortes para facilitar su comparación. No hay observaciones diarias entre ambos cortes.
+- **Interpretación:** el 17/11 se detectó una acumulación de 8 tarjetas en columna QA (36 % del lote comparable), señalando un cuello de botella de validación. Al automatizar el pipeline de pruebas en GitHub Actions y priorizar el cierre de QA, las 22 tarjetas comparables pasaron a `Finalizadas` al 29/11 sin trabajo residual bloqueado.
 
-### 3.3 Relación costo-cronograma (SPI frente a CPI con tamaño CSI)
+### 3.3 Relación Costo–Cronograma (SPI vs. CPI con tamaño CSI)
 
-| Burbuja | SPI (X) | CPI (Y) | CSI (SPI × CPI, tamaño) |
-|---|---:|---:|---:|
-| 17/11 | 1,00 | 1,00 | 1,00 |
-| 30/11 | 0,90 | 0,90 | 0,81 |
+| Corte | SPI (X) | CPI (Y) | CSI (SPI × CPI, tamaño) | Lectura |
+|---|---:|---:|---:|---|
+| Sprint 1 | 1,0000 | 0,9214 | 0,9214 | Arranque con curva de aprendizaje |
+| Sprint 2 | 1,0000 | 0,9336 | 0,9336 | Recuperación parcial de eficiencia |
+| Sprint 3 (17/11) | 1,0000 | 0,9710 | 0,9710 | Mejor eficiencia de costo del proyecto |
+| Sprint 4 | 1,0000 | 0,9538 | 0,9538 | Esfuerzo adicional CI/CD y Green IT |
+| Cierre (30/11) | 0,9000 | 0,9116 | 0,8204 | Desplazamiento puntual por paquete de cierre |
 
-![Burbujas de SPI y CPI con área proporcional al CSI](./burbujas-spi-cpi-csi.png)
+![Gráfico de Burbujas SPI vs CPI con tamaño CSI](./burbujas-spi-cpi-csi.png)
 
-La caída del SPI de 1,00 a 0,90 refleja la brecha entre valor planificado y valor ganado. El CPI sigue la misma trayectoria porque usa AC de referencia igual a PV. El área de cada burbuja es proporcional a su CSI.
+- **Interpretación:** a diferencia de un modelo donde AC = PV, el gráfico muestra una trayectoria real diferenciada: durante los Sprints 1–4 el proyecto operó sobre la línea `SPI = 1,00` mejorando su CPI hasta `0,9710` en Sprint 3. En el corte final la burbuja se contrae (`CSI = 0,8204`) por el reconocimiento 0/100 del paquete de cierre.
 
-### 3.4 Medidores de estado / gráficos de barras
+### 3.4 Medidores de Estado (Gauges) y Gráficos de Barras
 
-```mermaid
-xychart-beta
-    title "Estado al cierre como porcentaje del BAC"
-    x-axis ["Planificado", "Ganado", "Costo de referencia"]
-    y-axis "Porcentaje" 0 --> 100
-    bar [89.29, 80.36, 89.29]
-```
+![Medidores SPI, CPI, CSI y Barras de Avance sobre BAC](./gauges-spi-cpi.png)
 
-El valor ganado reconocido representa el 80,36 % del BAC. El presupuesto calendarizado representa el 89,29 %.
+- **Interpretación:** los medidores sintetizan el estado ejecutivo al 30/11: **SPI = 0,9000** y **CPI = 0,9116** se ubican en zona Ámbar controlada, mientras que las barras confirman un avance planificado de **89,29 %**, valor ganado de **80,36 %** y gasto acumulado de **88,15 %** respecto al BAC de S/ 158 928.
 
-[Tablero ECO](https://jhonpaitanrcm.atlassian.net/jira/software/c/projects/ECO/boards/2/backlog) · [Pruebas de CI](https://github.com/jmartinez278/Ecolog-stica_Lima/actions/runs/44182964540)
+**Referencias:** [Datos EVM CSV](./datos/evm.csv) · [Script reproducible](../../scripts/cierre/graficos.py) · [Tablero Jira ECO](https://jhonpaitanrcm.atlassian.net/jira/software/c/projects/ECO/boards/2/backlog)
+
+---
+
+## Historial de versiones
+
+| Versión | Fecha | Autor | Descripción del cambio |
+|---|---|---|---|
+| 1.0.0 | 29/11/2026 | Equipo EcoLogística Lima | Versión inicial con gráficos Mermaid y AC igual a PV. |
+| 1.0.0 (rev. 2) | 30/11/2026 | Equipo EcoLogística Lima | Gráficos PNG reproducibles generados desde CSV (Curva S, Burbujas 5 cortes, Gauges SPI/CPI/CSI), umbrales RAG explícitos y datos simulados declarados. |

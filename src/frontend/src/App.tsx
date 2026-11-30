@@ -31,7 +31,7 @@ export function App() {
     <AppHeader page={page} navigate={navigate} onLogout={() => {setToken(''); setPage('Inicio')}} />
     <main key={page} id="main-content" aria-label={page} tabIndex={-1} className="content">
       <PageErrorBoundary><Suspense fallback={<p className="loading" role="status">Cargando…</p>}>
-      {page === 'Inicio' && <HomePage onNavigate={navigate} />}
+      {page === 'Inicio' && <HomePage token={token} onNavigate={navigate} />}
       {page === 'Vehículos' && <VehiclesPage token={token} />}
       {page === 'Pedidos' && <OrdersPage token={token} />}
       {page === 'Conductores' && <DriversPage token={token} />}

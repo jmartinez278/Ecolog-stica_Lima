@@ -12,7 +12,7 @@ El nombre del archivo conserva `V_1_0_0` porque la consigna exige ese nombre exa
 
 ## Estado general
 
-El incremento técnico de US-011 a US-015 está publicado en la rama `sprint-2` (commit `53642da`) y fue integrado a `main` mediante el PR #1 (`51b8c59`). Amplía la gestión de conductores y clientes sin retirar las operaciones del Sprint 1. La entrega formal continúa **en proceso**: las cinco historias pasaron de `To Do` a `In Review / QA` en Jira el 06/10/2026; el Sprint 2 aún figura como `future`. **El único criterio para declarar una historia terminada es cumplir todos los puntos aplicables del [Definition of Done](<../../02 Planificación/01 Transformando a ágil V_1_0_1.md>).** Los escenarios BDD se comprueban dentro de DoD-10; un commit, un merge o una demostración por sí solos no cierran una historia.
+El incremento técnico de US-011 a US-015 está publicado en la rama `sprint-2` (commit `53642da`) y fue integrado a `main` mediante el PR #1 (`51b8c59`). Amplía la gestión de conductores y clientes sin retirar las operaciones del Sprint 1. La entrega formal continúa **en proceso**: las cinco historias pasaron de `To Do` a `In Review / QA` en Jira el 06/10/2026; el Sprint 2 aún figura como `future`. **El único criterio para declarar una historia terminada es cumplir todos los puntos aplicables del [Definition of Done](<../../02 Planificación/01 Transformando a ágil V_1_1_0.md>).** Los escenarios BDD se comprueban dentro de DoD-10; un commit, un merge o una demostración por sí solos no cierran una historia.
 
 ## Historias de Usuario completadas en este Sprint
 
@@ -26,7 +26,7 @@ El incremento técnico de US-011 a US-015 está publicado en la rama `sprint-2` 
 | US-014 / [ECO-20](https://jhonpaitanrcm.atlassian.net/browse/ECO-20) | Lista, filtro de activos y ficha de cliente; 404 si no existe. | Implementada; `In Review / QA` y DoD pendiente. |
 | US-015 / [ECO-21](https://jhonpaitanrcm.atlassian.net/browse/ECO-21) | Actualización de datos y condiciones de entrega; rechazo de correo inválido o duplicado. | Implementada; `In Review / QA` y DoD pendiente. |
 
-La [planificación](<../../02 Planificación/01 Transformando a ágil V_1_0_1.md>) define los escenarios oficiales de estas historias. El código incorpora rutas, servicios, repositorios, esquemas y formularios; los pedidos mantienen la regla del Sprint 1 de exigir un cliente activo. El Sprint 2 no incorpora optimización, mapas, emisiones ni reportes.
+La [planificación](<../../02 Planificación/01 Transformando a ágil V_1_1_0.md>) define los escenarios oficiales de estas historias. El código incorpora rutas, servicios, repositorios, esquemas y formularios; los pedidos mantienen la regla del Sprint 1 de exigir un cliente activo. El Sprint 2 no incorpora optimización, mapas, emisiones ni reportes.
 
 ## Evidencia técnica y límites
 

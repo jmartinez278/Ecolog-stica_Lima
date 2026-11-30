@@ -49,6 +49,41 @@ export type Client = {
   creado_en: string
 }
 
+export type DashboardSummary = {
+  total_orders: number
+  orders_by_status: Record<string, number>
+  fleet: {
+    total_vehicles: number
+    available_vehicles: number
+    total_capacity_kg: number
+    available_capacity_kg: number
+    by_state: Record<string, number>
+    by_emission_profile: { label: string; count: number }[]
+  }
+  drivers: {
+    total_drivers: number
+    active_drivers: number
+    available_drivers: number
+    by_state: Record<string, number>
+  }
+  clients: {
+    total_clients: number
+    active_clients: number
+    by_district: { district: string; count: number }[]
+  }
+  emissions: {
+    estimated_total_kg_co2e: number
+    avg_kg_co2e_per_order: number
+    potential_savings_kg_co2e: number
+    optimization_savings_pct: number
+    avg_emission_factor_kg_per_km: number
+    estimated_distance_km_per_order: number
+    active_orders_count: number
+    methodology: string
+    source: string
+  }
+}
+
 export function orderListPath(state: string): string {
   switch (state) {
     case '': return '/pedidos'

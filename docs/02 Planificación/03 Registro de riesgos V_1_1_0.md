@@ -5,9 +5,10 @@
 | Campo | Detalle |
 |---|---|
 | **Proyecto** | EcoLogística Lima – Optimizador de Rutas Sostenibles para DistriRápido S.A.C. |
-| **Integrantes** | Luis Antony Gonzalo Guerrero, Jhon Robert Paitan Montes, Marco Jhair Martinez Llanos, Rodrigo Vladimir Arce Curi |
+| **Integrantes** | Luis Antony Gonzalo Guerrero, Jhon Robert Paitan Montes, Marco Jhair Martinez Llanos, Rodrigo Vladimir Arce Curi, Piero Pool Chaupis Leguía |
 | **Fecha** | 08/09/2026 |
-| **Versión** | 1.0.0 |
+| **Última revisión** | 30/11/2026 |
+| **Versión** | 1.1.0 |
 | **Fase** | 02 – Planificación del Proyecto |
 | **Marco de referencia** | PMBOK / CMMI |
 
@@ -174,11 +175,22 @@ La gestión de riesgos se integrará al ciclo Scrum mediante las siguientes prá
 
 ---
 
-# 8. Historial de control de cambios
+# 8. Estado de Riesgos e Incidentes al Cierre (30/11/2026)
+
+| ID | Riesgo / Incidente | Estado al cierre | Resultado / Mitigación aplicada |
+|---|---|---|---|
+| R4 | Complejidad de metaheurísticas VRPTW frente al plazo | Materializado y controlado | Re-baselining documentado (`V_1_1_0`): US-001–US-015 cerradas y aceptadas; US-016–US-023 diferidas a Fase 2. |
+| R-INF-01 | Arranque en frío de Render (~38 s tras inactividad) | Activo / Mitigado | Sondeo periódico cada 6 h en `tests.yml` y precalentamiento previo a sustentación; plan B Docker Compose. |
+| R-INF-02 | Fallo de identidad CLI en promoción automática Vercel | Cerrado | Reemplazado por API REST `/v10/projects/.../promote/...` con `teamId` explícito en `deploy-production.yml`. |
+| R-INF-03 | Firefox Playwright en Windows sin VC++ (`msvcp140_1.dll`) | Mitigado | Matriz completa de 3 navegadores ejecutada obligatoriamente en CI (Ubuntu). |
+| R-TR-01 | Caducidad de base PostgreSQL free de Render a 30 días | Abierto (transición) | Respaldo `pg_dump` programado antes de los 30 días y recomendación de plan gestionado para DistriRápido S.A.C. |
+
+# 9. Historial de control de cambios
 
 | Versión | Fecha | Descripción |
 |---|---|---|
 | **1.0.0** | 08/09/2026 | Creación inicial del registro de riesgos del proyecto. |
+| **1.1.0** | 30/11/2026 | Actualización al cierre: registro de riesgos materializados, cerrados y de transición operativa (Render/Vercel/Windows) e incorporación del 5.º integrante. |
 
 ---
 
